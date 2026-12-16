@@ -203,14 +203,14 @@ testing_tools:
     darwin_amd64: '6711ea5ed9c0b205301c55df45be9ab760d2a30f5ca55ebf9c6df00cb66cff76'
     darwin_arm64: '60a0f6db457daa44858f7b84596878f0643f423fce6b5a4e5a7deb4971997875'
   # renovate: datasource=github-releases depName=helmfile/helmfile depType=testing_tools
-  helmfile: 'v1.8.7'
+  helmfile: 'v1.9.0'
   # helmfile_checksums are refreshed automatically by tools/update-helmfile-checksums
   # via Renovate postUpgradeTasks whenever the helmfile version above is bumped.
   helmfile_checksums:
-    linux_amd64: '33ce9d7507fb631a59361fb78878e48050932326f26b8a1e3946d774b6623bc2'
-    linux_arm64: 'fe86044ea1499d1b2b4650ec73f8929371db162897c04b37263b3000e645bdd9'
-    darwin_amd64: '11a5be75c8be7dc0d36e41a6b4f6bd2aa97ff899459f9b74888284abf689cd97'
-    darwin_arm64: '221b3a8b169514e75510f378d1658571dec4f1e3742baadbb8e3661f8f19399e'
+    linux_amd64: '8508bb7791ec5e934810f41f5d4919677819723499153245d182294c103ba563'
+    linux_arm64: '4cc00f45bfab617804d442c157e9c1cf302ec762508316d2108e501717390aec'
+    darwin_amd64: 'fed2015b33ad877f6486f5fd1d060767605cffaa9026c13bbcdabc9f223d70d0'
+    darwin_arm64: 'eee45bd3013589dbb2fcff023644e95e9337c16cab5677ab506838a5444cec69'
   # renovate: datasource=github-releases depName=kubernetes-sigs/kwok depType=testing_tools
   kwok: 'v0.8.0'
   # renovate: datasource=github-releases depName=kyverno/chainsaw depType=testing_tools
@@ -223,7 +223,7 @@ testing_tools:
     darwin_amd64: 'ddb56002ff8c6265f55ec40c82eb0ef0dddec5127dd12d4fc5e7953453481f4b'
     darwin_arm64: '502bef17dd822217e82590e9ccf01c1e26a56b3fa34a835789b9af73e82a169a'
   # renovate: datasource=github-releases depName=mikefarah/yq depType=testing_tools
-  yq: 'v4.54.3'
+  yq: 'v4.55.1'
   # AWS CLI used by the KMS e2e to provision keys against the MiniStack emulator.
   # renovate: datasource=pypi depName=awscli depType=testing_tools
   awscli: '1.46.3'
@@ -233,7 +233,7 @@ testing_tools:
   # Run with USE_SSL=1: sigstore's awskms signer hardcodes https://, so the e2e
   # serves TLS with a mkcert cert (see mkcert below).
   # renovate: datasource=docker depName=ministackorg/ministack depType=testing_tools
-  ministack_image: 'ministackorg/ministack:1.6.0'
+  ministack_image: 'ministackorg/ministack:1.6.1'
   # OpenBAO: the Linux Foundation Apache-2.0 fork of HashiCorp Vault, used by the
   # Vault KMS e2e to exercise the hashivault:// signing/verification path against
   # a real Transit secrets engine. API-identical to Vault; the sigstore hashivault
@@ -288,7 +288,7 @@ testing_tools:
   # kustomize-controller and helm-controller are the only controllers the
   # bundle consumes (OCIRepository -> Kustomization -> HelmRelease).
   # renovate: datasource=github-releases depName=fluxcd/flux2 depType=testing_tools
-  flux_version: 'v2.10.1'
+  flux_version: 'v2.10.2'
   # In-cluster Git server for the KWOK flux-git deployer lane (issue #963).
   # Rootless variant so the admin-user bootstrap can `kubectl exec gitea
   # admin user create` directly without su gymnastics.
